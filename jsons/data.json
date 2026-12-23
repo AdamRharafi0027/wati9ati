@@ -1,0 +1,1016 @@
+[
+{
+  "summary": {
+    "id": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+    "title": "البطاقة الوطنية للتعريف الإلكترونية",
+    "thematicId": "35aeb784-b5e0-41c7-bd72-b042802dffcd",
+    "administrationId": "c96fa715-c213-40ca-a7b8-1e2459c58a74",
+    "administrationTitle": "وزارة الداخلية-المديرية العامة للأمن الوطني"
+  },
+  "details": {
+    "id": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+    "locale": "ar",
+    "title": "البطاقة الوطنية للتعريف الإلكترونية",
+    "description": "إثبات الهوية؛ قضاء المصالح الإدارية؛ إنجاز جواز السفر؛ الإدلاء بها لدى المؤسسات العمومية أو الخاصة عند الاقتضاء؛  ولوج بعض الخدمات عن بعد...",
+    "price": "واجبات التنبر: 75 درهم 50 درهما (بالنسبة للأطفال أقل من 12 سنة)",
+    "delay": "10 أيام بالنسبة للمواطنين المقيمين بالمغرب 30 يوما بالنسبة للمغاربة المقيمين بالخارج ",
+    "averageDelay": 30,
+    "receivingAdministrations": [
+      {
+        "id": "c461e096-823c-46c9-a618-b66efc194d2e",
+        "locale": "ar",
+        "title": "المديرية العامة للأمن الوطني"
+      }
+    ],
+    "deliveringAdministrations": [
+      {
+        "id": "c461e096-823c-46c9-a618-b66efc194d2e",
+        "locale": "ar",
+        "title": "المديرية العامة للأمن الوطني"
+      }
+    ],
+    "thematicId": "35aeb784-b5e0-41c7-bd72-b042802dffcd",
+    "administrationInCharge": {
+      "id": "c96fa715-c213-40ca-a7b8-1e2459c58a74",
+      "locale": "ar",
+      "title": "وزارة الداخلية-المديرية العامة للأمن الوطني"
+    }
+  },
+  "documents": [
+    {
+      "id": "ab856aa9-ca07-4fc2-bc1a-5530fd7e6763",
+      "title": "نسخة موجزة من رسم الولادة",
+      "procedureId": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "subThematicId": "d07c9231-446e-421e-9032-66539fcb6458",
+      "correlationId": "238f699d-cb32-4e20-8af7-b4279f619c40",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 0
+    },
+    {
+      "id": "bb7a7a85-fa5f-48da-bbbd-a4538bdc3b25",
+      "title": "شهادة الإقامة",
+      "procedureId": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "subThematicId": "d07c9231-446e-421e-9032-66539fcb6458",
+      "correlationId": "6c5bd180-3bda-4cbc-9e91-7e53ea39c5a4",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 1
+    },
+    {
+      "id": "8ecd6f9e-abc4-48dd-8464-54f1516f649c",
+      "title": "صورة فوتوغرافية للتعريف",
+      "procedureId": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "subThematicId": "d07c9231-446e-421e-9032-66539fcb6458",
+      "correlationId": "8bc58ae2-4a04-40ff-8c2b-e880ab67cb31",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 2
+    },
+    {
+      "id": "b7abcf37-7349-40af-b9f8-b5cb5e080cb4",
+      "title": "واجبات التمبر",
+      "procedureId": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "subThematicId": "d07c9231-446e-421e-9032-66539fcb6458",
+      "correlationId": "39ee702c-3760-491c-b331-3e5393447dce",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 3
+    },
+    {
+      "id": "f39f9f6d-0c9d-419d-b86e-01a84744e1f6",
+      "title": "شهادة التسجيل القنصلي بالنسبة للمغاربة المقيمين بالخارج",
+      "procedureId": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "subThematicId": "d07c9231-446e-421e-9032-66539fcb6458",
+      "correlationId": "a896f733-1939-4219-8a90-8515752ffec5",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 4
+    },
+    {
+      "id": "c6692e56-8321-4bf7-a9c2-66ea65a5295e",
+      "title": "نظير أو نسخة من الوثيقة الممنوحة بموجبها الجنسية المغربية (بالنسبة للأجانب الذين اكتسبوا الجنسية المغربية)",
+      "procedureId": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "subThematicId": "d07c9231-446e-421e-9032-66539fcb6458",
+      "correlationId": "9619dcdd-923c-4231-bca7-905e6494bb21",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 5
+    },
+    {
+      "id": "02a30eaa-cb85-4a15-8399-6922e0c6c57d",
+      "title": "شهادة الجنسية المغربية (إذا وقع شك في جنسية طالب البطاقة)",
+      "procedureId": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "subThematicId": "d07c9231-446e-421e-9032-66539fcb6458",
+      "correlationId": "464d9761-2523-46a5-9d2a-2d0742c2cedb",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 6
+    },
+    {
+      "id": "e68e592e-a92f-492d-bdf4-1f17ca3e0c42",
+      "title": "نظير من البطاقة الوطنية للتعريف للنائب الشرعي (بالنسبة للقاصرين)",
+      "procedureId": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "subThematicId": "d07c9231-446e-421e-9032-66539fcb6458",
+      "correlationId": "f5907a4d-a785-4fdc-a6c4-11942be5540a",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 7
+    },
+    {
+      "id": "2872d750-718a-4256-a778-3498b7d4a998",
+      "title": "نسخة  من عقد الزواج، نسخة من رسم وفاة الزوج أو الزوجة، نسخة من رسم ولادة الزوج، شهادة الإقامة، البطاقة الوطنية التي بحوزة المعني بالأمر",
+      "procedureId": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "subThematicId": "d07c9231-446e-421e-9032-66539fcb6458",
+      "correlationId": "20473d35-53d8-4d88-b858-8304dd7f4341",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 8
+    }
+  ]
+},
+{
+  "summary": {
+    "id": "dfea8b5a-719c-4dc2-b269-0996748b808b",
+    "title": "الحصول على نسخة موجزة أو كاملة من رسم الولادة",
+    "thematicId": "27f734c1-797d-400c-98bf-853bf6205b5c",
+    "administrationId": "925069a9-37d9-428c-9024-29c9b29e13c2",
+    "administrationTitle": "الجماعة"
+  },
+  "details": {
+    "id": "dfea8b5a-719c-4dc2-b269-0996748b808b",
+    "locale": "ar",
+    "title": "الحصول على نسخة موجزة أو كاملة من رسم الولادة",
+    "description": "الحصول على نسخة موجزة أو كاملة من رسم الولادة",
+    "price": "واجبات الشيات : درهمان  ",
+    "delay": "على الفور",
+    "averageDelay": 1,
+    "receivingAdministrations": [
+      {
+        "id": "3e22341f-5dd4-4299-ba8b-50c2190f43bc",
+        "locale": "ar",
+        "title": "الجماعة التابع لهل مكتب الحالة المدنية الماسك لرسم الولادة"
+      }
+    ],
+    "deliveringAdministrations": [
+      {
+        "id": "3e22341f-5dd4-4299-ba8b-50c2190f43bc",
+        "locale": "ar",
+        "title": "الجماعة التابع لهل مكتب الحالة المدنية الماسك لرسم الولادة"
+      }
+    ],
+    "thematicId": "27f734c1-797d-400c-98bf-853bf6205b5c",
+    "administrationInCharge": {
+      "id": "925069a9-37d9-428c-9024-29c9b29e13c2",
+      "locale": "ar",
+      "title": "الجماعة"
+    }
+  },
+  "documents": [
+    {
+      "id": "831c6911-ce87-4da3-8f7b-604778bc97ae",
+      "title": "نسخة من رسم الولادة مهما كان تاريخ إصدارها؛",
+      "procedureId": "dfea8b5a-719c-4dc2-b269-0996748b808b",
+      "subThematicId": "1299e7cd-eb2b-4a4a-961a-f2697510029e",
+      "correlationId": "89896d8b-3445-4a8e-a690-45e9a1b0177c",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 0
+    },
+    {
+      "id": "01bca2f3-ab52-43e0-9031-80a5b6355abc",
+      "title": ". الدفتر العائلي أو كناش التعريف والحالة المدنية؛",
+      "procedureId": "dfea8b5a-719c-4dc2-b269-0996748b808b",
+      "subThematicId": "1299e7cd-eb2b-4a4a-961a-f2697510029e",
+      "correlationId": "89896d8b-3445-4a8e-a690-45e9a1b0177c",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 1
+    },
+    {
+      "id": "c71a162f-e0a5-42ba-9526-a9c85699d50a",
+      "title": ". البطاقة الوطنية للتعريف الإلكترونية لمن يتوفر عليها؛",
+      "procedureId": "dfea8b5a-719c-4dc2-b269-0996748b808b",
+      "subThematicId": "1299e7cd-eb2b-4a4a-961a-f2697510029e",
+      "correlationId": "89896d8b-3445-4a8e-a690-45e9a1b0177c",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 2
+    },
+    {
+      "id": "6bc2b7a9-6df3-4dd8-b9a1-db3a18bba954",
+      "title": "تقديم مراجع تسجيل رسم الولادة (رقم الرسم والسنة).",
+      "procedureId": "dfea8b5a-719c-4dc2-b269-0996748b808b",
+      "subThematicId": "1299e7cd-eb2b-4a4a-961a-f2697510029e",
+      "correlationId": "89896d8b-3445-4a8e-a690-45e9a1b0177c",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 3
+    }
+  ]
+},
+{
+  "summary": {
+    "id": "580ffdaa-2206-4650-8cde-ec5d47888789",
+    "title": " الحصول على جواز السفر البيومتري بالنسبة للأشخاص الراشدين بالمغرب",
+    "thematicId": "35aeb784-b5e0-41c7-bd72-b042802dffcd",
+    "administrationId": "ece82675-d92d-4330-abb1-2dc904963327",
+    "administrationTitle": "وزارة الداخلية- مديرية الأمن والمستندات"
+  },
+  "details": {
+    "id": "580ffdaa-2206-4650-8cde-ec5d47888789",
+    "locale": "ar",
+    "title": " الحصول على جواز السفر البيومتري بالنسبة للأشخاص الراشدين بالمغرب",
+    "description": "تقدم وزارة الداخلية خدمة الحصول على جواز السفر البيومتري لكل مواطن مغربي راشد مقيم بالمغرب أو بالخارج يتقدم بطلب لهذا الغرض ولم يكن موضوع إجراء قضائي يحرمه من الحصول على هذه الوثيقة. ولا يمكن لطالب جواز السفر البيومتري سحب جوازه الجديد إلا بعد إلغاء جوازه القديم في حالة التجديد",
+    "price": "واجبات التمبر: 500 درهم",
+    "delay": " 15 يوما    ",
+    "averageDelay": 15,
+    "receivingAdministrations": [
+      {
+        "id": "23a45764-c7c5-4b07-a429-f7bd3451c52b",
+        "locale": "ar",
+        "title": "الملحقات الإدارية والقيادات"
+      }
+    ],
+    "deliveringAdministrations": [
+      {
+        "id": "23a45764-c7c5-4b07-a429-f7bd3451c52b",
+        "locale": "ar",
+        "title": "الملحقات الإدارية والقيادات"
+      }
+    ],
+    "thematicId": "35aeb784-b5e0-41c7-bd72-b042802dffcd",
+    "administrationInCharge": {
+      "id": "ece82675-d92d-4330-abb1-2dc904963327",
+      "locale": "ar",
+      "title": "وزارة الداخلية- مديرية الأمن والمستندات"
+    }
+  },
+  "documents": [
+    {
+      "id": "4fa04bcf-3a7e-4588-a317-cf012b928dcf",
+      "title": "استمارة طلب الحصول على جواز السفر البيومتري، المتوفرة على بوابة وزارة الداخلية www.passeport.ma ، معبأة وموقعة ومؤرخة من طرف صاحب الطلب",
+      "procedureId": "580ffdaa-2206-4650-8cde-ec5d47888789",
+      "subThematicId": "da07d580-7fb7-4fd8-b953-a5ba7e7a219b",
+      "correlationId": "297b250b-2c68-41a6-a36b-7da855f1359a",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 0
+    },
+    {
+      "id": "9d1dcfd2-126b-4083-8fd7-bb09194627b7",
+      "title": "التمبر الإلكتروني لإتمام ملء الاستمارة ولتبرير دفع واجبات التمبر المحدثة بموجب التشريع الجاري به العمل",
+      "procedureId": "580ffdaa-2206-4650-8cde-ec5d47888789",
+      "subThematicId": "da07d580-7fb7-4fd8-b953-a5ba7e7a219b",
+      "correlationId": "e4225c33-9bee-47de-bb09-ac0a2a8f7342",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 1
+    },
+    {
+      "id": "84c6f0a7-ddc3-4ca2-a3a8-53d980ce176f",
+      "title": "نسخة من البطاقة الوطنية للتعريف الإلكترونية سارية الصلاحية",
+      "procedureId": "580ffdaa-2206-4650-8cde-ec5d47888789",
+      "subThematicId": "da07d580-7fb7-4fd8-b953-a5ba7e7a219b",
+      "correlationId": "a1caf4d6-5fb1-4ff5-9131-796258fee35a",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 2
+    },
+    {
+      "id": "982cb9f8-d85b-465b-accd-9e27d5a50d68",
+      "title": "صورة فوتوغرافية للتعريف حديثة، ذات خلفية بيضاء أو زرقاء أو رمادية، (حجم 35x45 مم)، تظهر بوضوح ملامح وجه صاحب الطلب",
+      "procedureId": "580ffdaa-2206-4650-8cde-ec5d47888789",
+      "subThematicId": "da07d580-7fb7-4fd8-b953-a5ba7e7a219b",
+      "correlationId": "c0d19407-212a-42e1-9907-874ac84757c1",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 3
+    },
+    {
+      "id": "356ebe2f-0661-4d64-8a00-fd47288385ef",
+      "title": "في حالة التجديد، الإدلاء بجواز السفر القديم أو ما يبرر مصيره",
+      "procedureId": "580ffdaa-2206-4650-8cde-ec5d47888789",
+      "subThematicId": "da07d580-7fb7-4fd8-b953-a5ba7e7a219b",
+      "correlationId": "47f41ace-145a-4abd-9ed0-f979851e067b",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 4
+    },
+    {
+      "id": "e9802402-d6ef-4b0b-8d5c-1fb6bc615173",
+      "title": "في حالة سرقة أو ضياع جواز السفر، الإدلاء بشهادة التصريح بالسرقة أو الضياع تشير إلى رقم الجواز المسروق أو الضائع",
+      "procedureId": "580ffdaa-2206-4650-8cde-ec5d47888789",
+      "subThematicId": "da07d580-7fb7-4fd8-b953-a5ba7e7a219b",
+      "correlationId": "f262e38d-d40b-4349-b915-a501e6386ac4",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 5
+    }
+  ]
+},
+{
+  "summary": {
+    "id": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+    "title": "شهادة الإقامة الجبائية",
+    "thematicId": "22c7ee99-87af-4a65-813c-6f021fb55256",
+    "administrationId": "a2d0e914-e85c-4911-a361-026c694cf3ec",
+    "administrationTitle": "وزارة الاقتصاد والمالية-المديرية العامة للضرائب"
+  },
+  "details": {
+    "id": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+    "locale": "ar",
+    "title": "شهادة الإقامة الجبائية",
+    "description": "إثبات الإقامة الجبائية لتجنب الازدواج الضريبي",
+    "price": "بالمجان",
+    "delay": "• على الفور :  بالنسبة للطلبات الإلكترونية\n\n • يومان: بالنسبة للطلبات التى لم تودع بطريقة الكترونية",
+    "averageDelay": 2,
+    "receivingAdministrations": [
+      {
+        "id": "c71dbf0e-4625-4f14-8cef-9eb9aa65200a",
+        "locale": "ar",
+        "title": "مكاتب الاستقبال للمديريات الجهوية و الإقليمية للضرائب"
+      },
+      {
+        "id": "4eb6a456-d459-446c-a0fc-a23f568f95e9",
+        "locale": "ar",
+        "title": "وزارة الاقتصاد والمالية وإصلاح الإدارة-المديرية العامة للضرائب"
+      }
+    ],
+    "deliveringAdministrations": [
+      {
+        "id": "c71dbf0e-4625-4f14-8cef-9eb9aa65200a",
+        "locale": "ar",
+        "title": "مكاتب الاستقبال للمديريات الجهوية و الإقليمية للضرائب"
+      },
+      {
+        "id": "4eb6a456-d459-446c-a0fc-a23f568f95e9",
+        "locale": "ar",
+        "title": "وزارة الاقتصاد والمالية وإصلاح الإدارة-المديرية العامة للضرائب"
+      }
+    ],
+    "thematicId": "22c7ee99-87af-4a65-813c-6f021fb55256",
+    "administrationInCharge": {
+      "id": "a2d0e914-e85c-4911-a361-026c694cf3ec",
+      "locale": "ar",
+      "title": "وزارة الاقتصاد والمالية-المديرية العامة للضرائب"
+    }
+  },
+  "documents": [
+    {
+      "id": "7c7dda00-2529-4497-88c0-597f8ded4eb7",
+      "title": "• طلب إلكتروني",
+      "procedureId": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+      "subThematicId": "92aa8699-a63c-4670-8fda-07827ecb29b1",
+      "correlationId": "a34ce9de-c5aa-47a7-9533-5901f10df0d9",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 0
+    },
+    {
+      "id": "9c7f8f09-9791-45ec-81ce-c58ccbfccabc",
+      "title": "بالنسبة للطلبات التى لم تودع بطريقة الكترونية:",
+      "procedureId": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+      "subThematicId": "92aa8699-a63c-4670-8fda-07827ecb29b1",
+      "correlationId": "c7e39b9a-22bd-4729-b0e1-268d2c406bf6",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 1
+    },
+    {
+      "id": "3c368274-c1af-4faf-a301-795674f28265",
+      "title": "بالنسبة للأشخاص الذاتيين:",
+      "procedureId": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+      "subThematicId": "92aa8699-a63c-4670-8fda-07827ecb29b1",
+      "correlationId": "324f0d51-ec30-4735-8761-71f12182bc6f",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 2
+    },
+    {
+      "id": "7c1cada6-db75-4ad8-a435-3a1b2ef87e07",
+      "title": "• طلب نموذج رقم  AAC310.",
+      "procedureId": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+      "subThematicId": "92aa8699-a63c-4670-8fda-07827ecb29b1",
+      "correlationId": "f995e6cf-4fed-42c9-aa2c-f0ca8e17cbf2",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 3
+    },
+    {
+      "id": "eb510b51-ac74-4a9a-b535-2366fd073536",
+      "title": "• أية وثيقة تثبت أن مقدم الطلب لديه موطن دائم في المغرب، أو مركز مصالحه الاقتصادية؛",
+      "procedureId": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+      "subThematicId": "92aa8699-a63c-4670-8fda-07827ecb29b1",
+      "correlationId": "5c5eb6ef-89f0-4536-9efa-97cc0ba62119",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 4
+    },
+    {
+      "id": "ac7a1391-62c5-4f4d-8b09-0c7aeb705934",
+      "title": "• نسخ من جوازات السفر أو الوثائق التي تبرر أن مدة الإقامة المستمرة أو المتقطعة في المغرب تتجاوز 183 يومًا لمدة 365 يومًا.",
+      "procedureId": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+      "subThematicId": "92aa8699-a63c-4670-8fda-07827ecb29b1",
+      "correlationId": "6b0df21d-db63-4c72-b0a7-4e42744a6c55",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 5
+    },
+    {
+      "id": "24ccba23-93a5-4632-a6a6-e17aadfc1904",
+      "title": "بالنسبة للأشخاص الاعتباريين:",
+      "procedureId": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+      "subThematicId": "92aa8699-a63c-4670-8fda-07827ecb29b1",
+      "correlationId": "80f584db-dfe5-40be-9575-d68b22033e29",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 6
+    },
+    {
+      "id": "f2bb1d73-9047-4b6d-b662-8de3cab7c9d8",
+      "title": "• طلب نموذج رقم  AAC310 ؛",
+      "procedureId": "359bee16-4be0-40d2-b95b-460ba710e3d4",
+      "subThematicId": "92aa8699-a63c-4670-8fda-07827ecb29b1",
+      "correlationId": "0787a301-dd3e-472c-ba0b-fcf6f60c107e",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 7
+    }
+  ]
+},
+{
+  "summary": {
+    "id": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+    "title": " منحة الوفاة لفائدة المتقاعدين المؤمنين",
+    "thematicId": "87a96a4a-06ac-4bfa-b533-a26e4bb4fb33",
+    "administrationId": "f6f84cf0-9577-4584-9d94-219caec325ba",
+    "administrationTitle": "إدارة الدفاع الوطني"
+  },
+  "details": {
+    "id": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+    "locale": "ar",
+    "title": " منحة الوفاة لفائدة المتقاعدين المؤمنين",
+    "description": " منحة الوفاة لفائدة المتقاعدين المؤمنين",
+    "price": "بالمجان",
+    "delay": "60 يوما",
+    "averageDelay": 60,
+    "receivingAdministrations": [
+      {
+        "id": "ee908aad-2f0b-4185-85e1-4645a0e013d3",
+        "locale": "ar",
+        "title": "المديرية العامة للمصالح الاجتماعية للقوات المسلحة الملكية"
+      }
+    ],
+    "deliveringAdministrations": [
+      {
+        "id": "ee908aad-2f0b-4185-85e1-4645a0e013d3",
+        "locale": "ar",
+        "title": "المديرية العامة للمصالح الاجتماعية للقوات المسلحة الملكية"
+      }
+    ],
+    "thematicId": "87a96a4a-06ac-4bfa-b533-a26e4bb4fb33",
+    "administrationInCharge": {
+      "id": "f6f84cf0-9577-4584-9d94-219caec325ba",
+      "locale": "ar",
+      "title": "إدارة الدفاع الوطني"
+    }
+  },
+  "documents": [
+    {
+      "id": "fb015cb6-89f2-4a57-be70-fed0e5677f4c",
+      "title": "في حالة زواج المؤمن عليه ولديه أبناء",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "7ed45ff1-b915-4dc7-be72-e90b674cb88e",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 0
+    },
+    {
+      "id": "20bac8ec-15c2-44bb-8833-5cd0d5116906",
+      "title": "نسخة من البطاقة الوطنية للتعريف الالكترونية للمؤمن عليه",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "8d09c29d-d26f-4758-bdee-8278357dd29f",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 1
+    },
+    {
+      "id": "8ca86f9f-a3be-4f1b-a9d4-6682b5cb3d94",
+      "title": "شهادة الوفاة الطبية",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "adcaf80e-2aa9-4f06-9e28-6eb1338799b9",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 2
+    },
+    {
+      "id": "5119f9f0-0757-4153-bf55-f4e06c101060",
+      "title": "نسخة موجزة من رسم الوفاة",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "c193a0e7-a4cf-4ec2-8f6e-df83e081565f",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 3
+    },
+    {
+      "id": "dc3d150e-938b-4cf9-b2e5-dd6492f13931",
+      "title": "نسخة من عقد الزواج",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "20b1ca44-2f39-4d99-80a3-ee06f505b7f8",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 4
+    },
+    {
+      "id": "2d6b6910-6367-4681-b19e-d7662c5e9d34",
+      "title": "نسخة من عقد الاراثة",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "9d6b133c-c3a6-4e9f-a7a2-2e538c2cfb9f",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 5
+    },
+    {
+      "id": "ab97f3de-4e05-4a02-b675-f6c05259df27",
+      "title": "نسخة من البطاقة الوطنية للتعريف الالكترونية للأرملة",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "26d5298c-a978-4850-9796-00458e7434c2",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 6
+    },
+    {
+      "id": "2118acd2-15b5-4070-903f-fba1d85fd026",
+      "title": "نسخة من البطاقة الوطنية للتعريف الالكترونية للأبناء البالغين سن الرشد",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "4fd7a8a5-29f1-442c-99a2-09e1b02c53a3",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 7
+    },
+    {
+      "id": "37941784-7ed9-4a3b-8367-266b639f4830",
+      "title": "موجب حضانة للأبناء غير البالغين سن الرشد",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "2cdb5315-f92e-4e25-998d-ee441cff9794",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 8
+    },
+    {
+      "id": "901cd5ce-882c-4f19-9dcb-86259e521fce",
+      "title": "عقد الحجر في حالة إعاقة أحد الأبناء",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "49cef5e9-4153-4cb6-8f41-a2ed5853fa6e",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 9
+    },
+    {
+      "id": "ba2d97be-eb5b-47a4-8a20-9a796650b1c9",
+      "title": "في حالة عزوبة المؤمن عليه",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "e9eab5ce-dadf-4cfa-bb75-4a69ff0fbad7",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 10
+    },
+    {
+      "id": "3c77db00-efbd-4f59-b6b9-96004582f261",
+      "title": "نسخة من البطاقة الوطنية للتعريف الالكترونية للمؤمن عليه",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "518a5e4c-aee4-4368-8d4b-793e9c929df1",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 11
+    },
+    {
+      "id": "6012881c-b09d-432e-b9f9-2da7ccf3bce7",
+      "title": "شهادة الوفاة الطبية",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "5558d0bf-c2dc-4219-920c-c41bab017814",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 12
+    },
+    {
+      "id": "cc71997a-f2fd-4472-85b0-871e8668f726",
+      "title": "نسخة موجزة من رسم الوفاة",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "aafbdcb8-25d7-4485-a7b5-8a881c45f13e",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 13
+    },
+    {
+      "id": "0951901a-548e-4775-abc1-3b974cdabf85",
+      "title": "نسخة من عقد الزواج لوالدي المؤمن عليه",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "751964a5-5d0b-4b09-9e1d-9e5c959b01df",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 14
+    },
+    {
+      "id": "ce93dc7e-a31b-4b45-b6e7-c2ca0afa163c",
+      "title": "نسخة من عقد الإراثة",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "605b1a51-e516-447e-a6ee-3554980bad97",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 15
+    },
+    {
+      "id": "fb101286-066f-4659-b3b2-817bb8253cc9",
+      "title": "نسخة من البطاقة الوطنية للتعريف الالكترونية لوالدي المؤمن عليه",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "da043ffc-5e32-4631-9abd-7bbdcbe15d42",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 16
+    },
+    {
+      "id": "6de99458-8518-4c23-8de5-d0db4e5dbd38",
+      "title": "تصريح بالشرف يثبت وضعية العزوبة للمؤمن عليه",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "291e74d4-2aaa-4597-bcd6-9c5da4d78837",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 17
+    },
+    {
+      "id": "2f3bd9da-c2a5-4272-9461-1dcf609ce628",
+      "title": "في حالة زواج المؤمن عليه دون أبناء",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "c731fa4e-a5ef-42f1-af6c-1b74c62079c9",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 18
+    },
+    {
+      "id": "bfdf368a-89ad-4b1a-b2dc-f28498c0d7e6",
+      "title": "نسخة من البطاقة الوطنية للتعريف الالكترونية للمؤمن عليه",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "8d7ba15c-e9c1-4633-a693-6831899931cf",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 19
+    },
+    {
+      "id": "6f9c01c0-deee-4250-a239-2625884fad5b",
+      "title": "شهادة الوفاة الطبية",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "8c41aec5-0d19-46ff-baa8-d8cfb9ab771f",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 20
+    },
+    {
+      "id": "09e406da-b715-440c-bf45-b07db41b5687",
+      "title": "نسخة موجزة من رسم الوفاة",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "15083a1d-2b98-4e2f-bc19-32d86ea895ef",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 21
+    },
+    {
+      "id": "4f6182f8-3cec-4bb4-8074-834884330ef5",
+      "title": "نسخة من عقد الزواج",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "d6a0e595-f67a-43cf-b603-b3e868a67209",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 22
+    },
+    {
+      "id": "b60c0604-b2de-453f-96b2-fa55274bcc7c",
+      "title": "نسخة من عقد الاراثة",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "5e04ba50-0add-4944-aac7-fce79acaca86",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 23
+    },
+    {
+      "id": "c5c4563c-f4c9-4c74-849f-03ce89f87448",
+      "title": "نسخة من البطاقة الوطنية للتعريف الالكترونية للأرملة",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "eedeac08-8f81-4cf3-ada3-9f04db3ab67d",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 24
+    },
+    {
+      "id": "70512cee-d350-4198-bfbb-408ed8ad3407",
+      "title": "نسخة من البطاقة الوطنية للتعريف الالكترونية لوالدي المؤمن عليه",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "796d6354-ed9d-4125-a3a5-0eaf5376f766",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 25
+    },
+    {
+      "id": "e984e4cb-9986-4201-b172-45dc49e6f7dd",
+      "title": "نسخة موجزة من رسم الوفاة لوالدي المؤمن عليه في حالة وفاتهما",
+      "procedureId": "e98c874e-640b-4de5-9af4-ee8af114fed2",
+      "subThematicId": "be9467ab-b4ac-43dc-a4b1-753113376bee",
+      "correlationId": "69e6eaaa-ec47-4d40-ae9c-4b73fdc3a517",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 26
+    }
+  ]
+},
+{
+  "summary": {
+    "id": "a406f7ce-7190-48f0-b1c5-93bbe09805f2",
+    "title": "تصحيح تاريخ الازدياد",
+    "thematicId": "87a96a4a-06ac-4bfa-b533-a26e4bb4fb33",
+    "administrationId": "1bbfa8e9-4de5-490e-8eeb-a81d911c20d7",
+    "administrationTitle": "الصندوق الوطني للضمان الاجتماعي"
+  },
+  "details": {
+    "id": "a406f7ce-7190-48f0-b1c5-93bbe09805f2",
+    "locale": "ar",
+    "title": "تصحيح تاريخ الازدياد",
+    "description": "تصحيح تاريخ الازدياد",
+    "price": "بالمجان",
+    "delay": "60 يوما",
+    "averageDelay": 60,
+    "receivingAdministrations": [
+      {
+        "id": "111b463e-f792-4052-bdf6-43c59aabfc41",
+        "locale": "ar",
+        "title": "المديريات الجهوية ووكالات الصندوق الوطني للضمان الاجتماعي"
+      }
+    ],
+    "deliveringAdministrations": [
+      {
+        "id": "111b463e-f792-4052-bdf6-43c59aabfc41",
+        "locale": "ar",
+        "title": "المديريات الجهوية ووكالات الصندوق الوطني للضمان الاجتماعي"
+      }
+    ],
+    "thematicId": "87a96a4a-06ac-4bfa-b533-a26e4bb4fb33",
+    "administrationInCharge": {
+      "id": "1bbfa8e9-4de5-490e-8eeb-a81d911c20d7",
+      "locale": "ar",
+      "title": "الصندوق الوطني للضمان الاجتماعي"
+    }
+  },
+  "documents": [
+    {
+      "id": "9dc325f6-db80-4863-bb02-23623f1c74e2",
+      "title": "طلب تصحيح تاريخ الازدياد (08-1-321)",
+      "procedureId": "a406f7ce-7190-48f0-b1c5-93bbe09805f2",
+      "subThematicId": "bd3016c8-1746-47b5-ae22-0e158ef20316",
+      "correlationId": "025e5827-2874-480f-8e19-a05ad2d1416a",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 0
+    },
+    {
+      "id": "0895c829-36c6-4545-9e88-1b7ac2789997",
+      "title": "نسخة من البطاقة الوطنية للتعريف الإلكترونية أو سند الإقامة بالنسبة للأجانب (بطاقة الإقامة أو بطاقة التسجيل)",
+      "procedureId": "a406f7ce-7190-48f0-b1c5-93bbe09805f2",
+      "subThematicId": "bd3016c8-1746-47b5-ae22-0e158ef20316",
+      "correlationId": "8a7f3255-8be1-4d42-b0ca-cbdabc890188",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 1
+    },
+    {
+      "id": "6cd85663-65ad-42f1-8870-12ad58979970",
+      "title": "نسخة كاملة من رسم الولادة",
+      "procedureId": "a406f7ce-7190-48f0-b1c5-93bbe09805f2",
+      "subThematicId": "bd3016c8-1746-47b5-ae22-0e158ef20316",
+      "correlationId": "30f9d043-411a-4d60-a850-618a1b702881",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 2
+    },
+    {
+      "id": "19183533-1528-4c3a-bb9f-3b01649c13e7",
+      "title": "نسخة من بطاقة التسجيل بالصندوق الوطني للضمان الاجتماعي أو أي وثيقة تحمل رقم التسجيل",
+      "procedureId": "a406f7ce-7190-48f0-b1c5-93bbe09805f2",
+      "subThematicId": "bd3016c8-1746-47b5-ae22-0e158ef20316",
+      "correlationId": "7542d344-5324-41fa-8d44-fafc803e0daa",
+      "section": {
+        "sort": 0,
+        "title": "الوثائق المطلوبة"
+      },
+      "sort": 3
+    }
+  ],
+  "relatedProcedures": [
+    {
+      "id": "cb2a5a6a-4e41-49f2-868b-cd79e56afe17",
+      "locale": "ar",
+      "title": "بطاقة الإقامة للأجانب أو تجديدها",
+      "description": "تكوين ملف الحصول على بطاقة الإقامة أو تجديدها",
+      "price": "واجب التسجيل والتنبر 100 درهم",
+      "delay": "30 يوما",
+      "averageDelay": 30,
+      "receivingAdministrations": null,
+      "deliveringAdministrations": null,
+      "linkedSubThematic": "e324b293-c66a-4e3c-b62e-85d41d257f98",
+      "orientationRule": null,
+      "downloadableForms": null,
+      "downloadableCosts": null,
+      "isTransactionalActive": null,
+      "thematicId": "35aeb784-b5e0-41c7-bd72-b042802dffcd",
+      "administrationInCharge": {
+        "id": "f6f84cf0-9577-4584-9d94-219caec325ba",
+        "locale": null,
+        "title": null
+      }
+    },
+    {
+      "id": "d7b44d32-0379-45ea-97fa-17933905d400",
+      "locale": "ar",
+      "title": "الحصول على البطاقة الوطنية للتعريف (بالنسبة للمغاربة المقيمين بالخارج)",
+      "description": "الحصول على البطاقة الوطنية للتعريف",
+      "price": "75 درهما بالنسبة للرسوم القنصلية\n30 درهما بالنسبة لتعرفة على الخدمات (SEGMA)",
+      "delay": "60 يوما",
+      "averageDelay": 60,
+      "receivingAdministrations": null,
+      "deliveringAdministrations": null,
+      "linkedSubThematic": "d07c9231-446e-421e-9032-66539fcb6458",
+      "orientationRule": null,
+      "downloadableForms": null,
+      "downloadableCosts": null,
+      "isTransactionalActive": null,
+      "thematicId": "35aeb784-b5e0-41c7-bd72-b042802dffcd",
+      "administrationInCharge": {
+        "id": "af21c1e1-efe2-47fe-9833-106bb0c364b8",
+        "locale": null,
+        "title": null
+      }
+    },
+    {
+      "id": "eb22a3f6-95fb-423f-8964-39c6bcedc13c",
+      "locale": "ar",
+      "title": "البطاقة الوطنية للتعريف الإلكترونية",
+      "description": "إثبات الهوية؛ قضاء المصالح الإدارية؛ إنجاز جواز السفر؛ الإدلاء بها لدى المؤسسات العمومية أو الخاصة عند الاقتضاء؛ ولوج بعض الخدمات عن بعد...",
+      "price": "واجبات التنبر: 75 درهم، 50 درهما بالنسبة للأطفال أقل من 12 سنة",
+      "delay": "10 أيام بالنسبة للمواطنين المقيمين بالمغرب، 30 يوما بالنسبة للمغاربة المقيمين بالخارج",
+      "averageDelay": 30,
+      "receivingAdministrations": null,
+      "deliveringAdministrations": null,
+      "linkedSubThematic": "d07c9231-446e-421e-9032-66539fcb6458",
+      "orientationRule": null,
+      "downloadableForms": null,
+      "downloadableCosts": null,
+      "isTransactionalActive": null,
+      "thematicId": "35aeb784-b5e0-41c7-bd72-b042802dffcd",
+      "administrationInCharge": {
+        "id": "c96fa715-c213-40ca-a7b8-1e2459c58a74",
+        "locale": null,
+        "title": null
+      }
+    }
+  ]
+}
+]
