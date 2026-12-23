@@ -324,62 +324,113 @@ export default function AssistantPage() {
     bottomRef.current?.scrollIntoView({ behavior, block: "end" });
   }, [messages]);
 
+  const pendingRequest = useRef<{
+    requestId: string;
+    content: string;
+    context: { procedureId?: string; section?: AssistantSection };
+    history: AssistantHistoryMessage[];
+    language: AssistantLanguage;
+    attempt: number;
+  } | null>(null);
+
+  const makeRequestId = () => {
+    if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
+      return crypto.randomUUID();
+    }
+    return `req_${Date.now()}_${Math.random().toString(16).slice(2)}`;
+  };
+
   const sendMessage = useCallback(async (
     message: string,
     context: { procedureId?: string; section?: AssistantSection } = {},
+    options: { resume?: boolean; requestId?: string; history?: AssistantHistoryMessage[] } = {},
   ) => {
     const content = message.trim();
-    if (!content || isLoading) return;
+    if (!content || (isLoading && !options.resume)) return;
 
-    setMessages((current) => [...current, { id: nextId.current++, role: "user", content }]);
-    setInput("");
-    setRequestError(null);
-    setIsLoading(true);
-
-    const requestId = ++activeRequest.current;
-    const history = messages.slice(-12).map(({ role, content: historyContent }) => ({
+    const requestId = options.requestId ?? makeRequestId();
+    const history = options.history ?? messages.slice(-12).map(({ role, content: historyContent }) => ({
       role,
       content: historyContent,
     }));
 
-    try {
-      const response = await fetch("/api/assistant", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          message: content,
-          language,
-          history,
-          procedureId: context.procedureId ?? procedureId.current ?? undefined,
-          section: context.section,
-        }),
-      });
-      const payload: unknown = await response.json();
-      if (!response.ok) throw new AssistantRequestError(response.status);
-      if (!isAssistantResponse(payload)) throw new Error("Invalid assistant response.");
-      if (requestId !== activeRequest.current) return;
-      setRagEnabled(true);
-      setAssistantStatusLoaded(true);
-      setAssistantStatusError(false);
-      setMessages((current) => [...current, {
-        id: nextId.current++,
-        role: "assistant",
-        content: payload.message,
-        mode: payload.mode,
-        answer: payload.answer,
-        sources: payload.sources,
-      }]);
-    } catch (error) {
-      if (requestId === activeRequest.current) {
+    if (!options.resume) {
+      setMessages((current) => [...current, { id: nextId.current++, role: "user", content }]);
+      setInput("");
+    }
+    setRequestError(null);
+    setIsLoading(true);
+
+    const attempt = ++activeRequest.current;
+    pendingRequest.current = { requestId, content, context, history, language, attempt };
+
+    const runRequest = async (): Promise<void> => {
+      try {
+        const response = await fetch("/api/assistant", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            requestId,
+            message: content,
+            language,
+            history,
+            procedureId: context.procedureId ?? procedureId.current ?? undefined,
+            section: context.section,
+          }),
+        });
+        const payload: unknown = await response.json();
+        if (!response.ok) throw new AssistantRequestError(response.status);
+        if (!isAssistantResponse(payload)) throw new Error("Invalid assistant response.");
+        if (attempt !== activeRequest.current) return;
+        pendingRequest.current = null;
+        setRagEnabled(true);
+        setAssistantStatusLoaded(true);
+        setAssistantStatusError(false);
+        setMessages((current) => [...current, {
+          id: nextId.current++,
+          role: "assistant",
+          content: payload.message,
+          mode: payload.mode,
+          answer: payload.answer,
+          sources: payload.sources,
+        }]);
+        setIsLoading(false);
+      } catch (error) {
+        if (attempt !== activeRequest.current) return;
+        const isNetworkError = !(error instanceof AssistantRequestError)
+          && (error instanceof TypeError || (typeof navigator !== "undefined" && navigator.onLine === false));
+        if (isNetworkError) {
+          // Keep the same requestId and wait for connection to come back, then retry automatically.
+          setRequestError("انقطع الاتصال بالإنترنت. سنكمل نفس الطلب تلقائياً عند عودة الاتصال...");
+          setIsLoading(true);
+          return;
+        }
+        pendingRequest.current = null;
         setRequestError(assistantError(
           language,
           error instanceof AssistantRequestError ? error.status : undefined,
         ));
+        setIsLoading(false);
       }
-    } finally {
-      if (requestId === activeRequest.current) setIsLoading(false);
-    }
+    };
+
+    await runRequest();
   }, [isLoading, language, messages]);
+
+  useEffect(() => {
+    const retryPending = () => {
+      const pending = pendingRequest.current;
+      if (!pending) return;
+      if (activeRequest.current !== pending.attempt) return;
+      void sendMessage(pending.content, pending.context, {
+        resume: true,
+        requestId: pending.requestId,
+        history: pending.history,
+      });
+    };
+    window.addEventListener("online", retryPending);
+    return () => window.removeEventListener("online", retryPending);
+  }, [sendMessage]);
 
   useEffect(() => {
     if (initialRequestStarted.current) return;
@@ -401,6 +452,7 @@ export default function AssistantPage() {
 
   const startNewConversation = () => {
     activeRequest.current += 1;
+    pendingRequest.current = null;
     initialRequestStarted.current = true;
     setMessages([welcomeMessage]);
     procedureId.current = null;

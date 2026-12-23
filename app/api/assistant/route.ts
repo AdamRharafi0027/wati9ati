@@ -63,6 +63,40 @@ function parseHistory(value: unknown): AssistantHistoryMessage[] | null {
   return recentMessages.every(isHistoryMessage) ? recentMessages : null;
 }
 
+type CachedAssistantResult = {
+  body: unknown;
+  status: number;
+  expiresAt: number;
+};
+
+const assistantRequestCache = ((globalThis as typeof globalThis & {
+  __wati9atiAssistantRequestCache?: Map<string, Promise<CachedAssistantResult>>;
+}).__wati9atiAssistantRequestCache ??= new Map<string, Promise<CachedAssistantResult>>());
+
+function getCachedAssistantResult(requestId: string) {
+  const existing = assistantRequestCache.get(requestId);
+  if (!existing) return null;
+  return existing;
+}
+
+function setCachedAssistantResult(requestId: string, value: Promise<CachedAssistantResult>) {
+  assistantRequestCache.set(requestId, value);
+  void value.then((result) => {
+    if (result.status !== 200) {
+      const current = assistantRequestCache.get(requestId);
+      if (current === value) assistantRequestCache.delete(requestId);
+      return;
+    }
+    setTimeout(() => {
+      const current = assistantRequestCache.get(requestId);
+      if (current === value) assistantRequestCache.delete(requestId);
+    }, 5 * 60 * 1000).unref?.();
+  }).catch(() => {
+    const current = assistantRequestCache.get(requestId);
+    if (current === value) assistantRequestCache.delete(requestId);
+  });
+}
+
 export async function POST(request: Request) {
   let payload: unknown;
   try {
@@ -94,6 +128,11 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "قسم الإجراء غير صالح." }, { status: 400 });
   }
 
+  const requestId = payload.requestId;
+  if (requestId !== undefined && (typeof requestId !== "string" || requestId.length < 8 || requestId.length > 128)) {
+    return NextResponse.json({ error: "معرّف الطلب غير صالح." }, { status: 400 });
+  }
+
   const assistantRequest: AssistantRequest = {
     message: payload.message,
     language: payload.language,
@@ -102,35 +141,57 @@ export async function POST(request: Request) {
     ...(isAssistantSection(section) ? { section } : {}),
   };
 
-  if (!isRagConfigured()) {
-    return NextResponse.json(
-      {
-        error: assistantUnavailableMessage(assistantRequest.language),
-        code: "rag_not_configured",
-      },
-      { status: 503 },
-    );
+  if (typeof requestId === "string") {
+    const cached = getCachedAssistantResult(requestId);
+    if (cached) {
+      const result = await cached;
+      return NextResponse.json(result.body, { status: result.status });
+    }
   }
 
-  try {
-    return NextResponse.json(await answerWithRag(assistantRequest));
-  } catch (error) {
-    if (error instanceof RagServiceError) {
-      console.error("Could not complete the local RAG and Gemini assistant request.", error.message);
-      const message = assistantUnavailableMessage(assistantRequest.language, error.status === 429);
-      return NextResponse.json(
-        { error: message, code: error.status === 429 ? "rate_limited" : "rag_unavailable" },
-        { status: error.status },
-      );
+  const run = async (): Promise<CachedAssistantResult> => {
+    if (!isRagConfigured()) {
+      return {
+        body: {
+          error: assistantUnavailableMessage(assistantRequest.language),
+          code: "rag_not_configured",
+        },
+        status: 503,
+        expiresAt: Date.now() + 5 * 60 * 1000,
+      };
     }
 
-    console.error("Could not prepare a local RAG assistant response.", error);
-    return NextResponse.json(
-      {
-        error: assistantUnavailableMessage(assistantRequest.language),
-        code: "rag_unavailable",
-      },
-      { status: 502 },
-    );
-  }
+    try {
+      return {
+        body: await answerWithRag(assistantRequest),
+        status: 200,
+        expiresAt: Date.now() + 5 * 60 * 1000,
+      };
+    } catch (error) {
+      if (error instanceof RagServiceError) {
+        console.error("Could not complete the local RAG and Gemini assistant request.", error.message);
+        const message = assistantUnavailableMessage(assistantRequest.language, error.status === 429);
+        return {
+          body: { error: message, code: error.status === 429 ? "rate_limited" : "rag_unavailable" },
+          status: error.status,
+          expiresAt: Date.now() + 5 * 60 * 1000,
+        };
+      }
+
+      console.error("Could not prepare a local RAG assistant response.", error);
+      return {
+        body: {
+          error: assistantUnavailableMessage(assistantRequest.language),
+          code: "rag_unavailable",
+        },
+        status: 502,
+        expiresAt: Date.now() + 5 * 60 * 1000,
+      };
+    }
+  };
+
+  const resultPromise = run();
+  if (typeof requestId === "string") setCachedAssistantResult(requestId, resultPromise);
+  const result = await resultPromise;
+  return NextResponse.json(result.body, { status: result.status });
 }
