@@ -145,12 +145,42 @@ test("keeps renewal requirements conditional and does not match absent procedure
   assert.equal(retrieveLocalSections(request("ترخيص التنقيب عن النفط")), null);
 });
 
-test("explains in Arabic that the demo dataset does not include an absent procedure", async () => {
-  const response = await answerWithRag(request("كيف يمكنني الحصول على رخصة التنقيب عن النفط؟"));
-  assert.match(response.message, /نموذج تجريبي/u);
-  assert.match(response.message, /لا تشمل جميع المساطر والوثائق/u);
-  assert.match(response.message, /لم أجد هذا الإجراء ضمن البيانات الحالية/u);
-  assert.equal(response.answer.procedureTitle, null);
+test("falls back to normal chat when no matching procedure is found in local JSON", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalApiKey = process.env.GEMINI_API_KEY;
+  process.env.GEMINI_API_KEY = "test-key-not-a-real-secret";
+  let called = false;
+  globalThis.fetch = async () => {
+    called = true;
+    const responseAnswer: AssistantAnswer = {
+      directAnswer: "يمكنني مساعدتك بشكل عام، لكن هذه المعلومة غير موجودة في بيانات JSON الحالية.",
+      procedureTitle: null,
+      explanation: "",
+      requiredDocuments: [],
+      conditionalRequirements: [],
+      receivingAdministration: null,
+      processingAdministration: null,
+      fees: null,
+      processingDuration: null,
+      unavailableInformation: [],
+      followUpQuestions: [],
+    };
+    return new Response(JSON.stringify({
+      candidates: [{ content: { parts: [{ text: JSON.stringify(responseAnswer) }] } }],
+    }), { status: 200, headers: { "Content-Type": "application/json" } });
+  };
+
+  try {
+    const response = await answerWithRag(request("كيف يمكنني الحصول على رخصة التنقيب عن النفط؟"));
+    assert.equal(called, true);
+    assert.equal(response.mode, "conversation");
+    assert.equal(response.answer.procedureTitle, null);
+    assert.deepEqual(response.sources, []);
+  } finally {
+    globalThis.fetch = originalFetch;
+    if (originalApiKey === undefined) delete process.env.GEMINI_API_KEY;
+    else process.env.GEMINI_API_KEY = originalApiKey;
+  }
 });
 
 test("answers greetings conversationally without attaching a local data context", async () => {
