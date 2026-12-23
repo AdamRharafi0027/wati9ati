@@ -567,6 +567,14 @@ export default function AssistantPage() {
               id="assistant-question"
               maxLength={2000}
               onChange={(event) => setInput(event.target.value)}
+              onKeyDown={(event) => {
+                if (event.key === "Enter" && !event.shiftKey) {
+                  event.preventDefault();
+                  if (!isLoading && input.trim()) {
+                    void sendMessage(input);
+                  }
+                }
+              }}
               placeholder="اكتب سؤالك حول إجراء إداري..."
               ref={inputRef}
               rows={2}

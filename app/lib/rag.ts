@@ -167,6 +167,56 @@ function parseGeminiAnswer(payload: unknown): AssistantAnswer {
   return parseAssistantAnswer(extractJsonObject(text));
 }
 
+async function rewriteQueryForJsonSearch(request: AssistantRequest): Promise<string | null> {
+  const apiKey = process.env.GEMINI_API_KEY?.trim();
+  if (!apiKey) return null;
+
+  const response = await fetch(
+    `${GEMINI_API_URL}/models/${GEMINI_CHAT_MODEL}:generateContent`,
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "x-goog-api-key": apiKey,
+      },
+      body: JSON.stringify({
+        contents: [{
+          role: "user",
+          parts: [{
+            text: [
+              "Rewrite the user's message as a short Arabic search query for Moroccan administrative procedure data.",
+              "If the message is in French, Darija, Latin letters, or misspelled, translate/normalize it to Arabic.",
+              "Return only the Arabic procedure name or keywords. No explanation.",
+              `User message: ${request.message}`,
+            ].join("\n"),
+          }],
+        }],
+        generationConfig: {
+          maxOutputTokens: 60,
+          temperature: 0,
+        },
+      }),
+      cache: "no-store",
+      signal: AbortSignal.timeout(30000),
+    },
+  );
+
+  if (!response.ok) return null;
+  let payload: unknown = null;
+  try {
+    payload = await response.json() as unknown;
+  } catch {
+    return null;
+  }
+  try {
+    const text = getGeminiText(payload).replace(/^["'`]+|["'`]+$/g, "").trim();
+    if (!text || text.length > 120 || text.startsWith("{")) return null;
+    return text;
+  } catch {
+    return null;
+  }
+}
+
 function buildSystemInstruction(language: AssistantLanguage, mode: "json" | "chat") {
   if (mode === "chat") {
     return [
@@ -296,7 +346,19 @@ export async function answerWithRag(request: AssistantRequest): Promise<Assistan
     retrieval = null;
   }
 
-  // 3) If JSON data is found, send it to Gemini and answer from that JSON context.
+  // 3) If not found, ask Gemini to rewrite/translate the query to Arabic, then search JSON again.
+  if (!retrieval) {
+    const rewritten = await rewriteQueryForJsonSearch(request);
+    if (rewritten && rewritten !== request.message) {
+      try {
+        retrieval = retrieveLocalSections({ ...request, message: rewritten });
+      } catch {
+        retrieval = null;
+      }
+    }
+  }
+
+  // 4) If JSON data is found, send it to Gemini and answer from that JSON context.
   if (retrieval) {
     const answer = await generateStructuredAnswer(request, "json", formatRetrievedContext(retrieval));
     return {
@@ -314,7 +376,7 @@ export async function answerWithRag(request: AssistantRequest): Promise<Assistan
     };
   }
 
-  // 4) If not found in JSON data, answer as normal chat.
+  // 5) If still not found in JSON data, answer as normal chat.
   const answer = await generateStructuredAnswer(request, "chat", null);
   return {
     message: answer.directAnswer,
