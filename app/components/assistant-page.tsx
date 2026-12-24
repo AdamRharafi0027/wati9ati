@@ -475,22 +475,6 @@ export default function AssistantPage() {
           <span aria-hidden="true" className="assistant-back-icon"><ArrowRight size={15} /></span>
           <span className="assistant-back-copy"><span>العودة إلى</span><strong>وثيقتي</strong></span>
         </Link>
-        <div className="assistant-intro">
-          <span className="assistant-eyebrow">
-            <Sparkles size={14} />
-            {assistantStatusLoaded && ragEnabled ? "مساعدك الإداري بالذكاء الاصطناعي" : "مساعدك الإداري"}
-          </span>
-          <h1>فهم الإجراءات كيولي أسهل</h1>
-          <p>
-            {!assistantStatusLoaded
-              ? "كنتحقق من توفر المساعد..."
-              : assistantStatusError
-                ? "ما قدرناش نتحققو من إعداد المساعد. عاود تحميل الصفحة أو حاول من جديد."
-              : ragEnabled
-                ? "سول على الإجراءات الإدارية، وغادي نقلبو فالمعطيات المحلية ونشرحها ليك ببساطة."
-                : "المساعد غير متاح حالياً لأنه ما قدرش يتصل بخدمة الإجابة."}
-          </p>
-        </div>
 
         <section aria-label="محادثة مع مساعد وثيقتي" className="assistant-panel">
           <header className="assistant-panel-header">
