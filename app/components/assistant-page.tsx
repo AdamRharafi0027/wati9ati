@@ -377,6 +377,9 @@ export default function AssistantPage() {
 
     const runRequest = async (): Promise<void> => {
       try {
+        if (typeof navigator !== "undefined" && navigator.onLine === false) {
+          throw new TypeError("offline");
+        }
         const response = await fetch("/api/assistant", {
           method: "POST",
           headers: { "Content-Type": "application/json" },

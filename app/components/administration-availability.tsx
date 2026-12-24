@@ -40,9 +40,13 @@ export default function AdministrationAvailability({
         </span>
         <span className="availability-label-fr" dir="ltr">{fr}</span>
       </div>
-      <p className="availability-reason">{availability.reasonAr}</p>
-      <p className="availability-reason-fr" dir="ltr">{availability.reasonFr}</p>
-      <p className="availability-note">{availability.noteAr}</p>
+      {!compact && (
+        <>
+          <p className="availability-reason">{availability.reasonAr}</p>
+          <p className="availability-reason-fr" dir="ltr">{availability.reasonFr}</p>
+          <p className="availability-note">{availability.noteAr}</p>
+        </>
+      )}
     </div>
   );
 }
