@@ -274,6 +274,17 @@ function StructuredAnswer({
 
 export default function AssistantPage() {
   const router = useRouter();
+
+  useEffect(() => {
+    document.body.classList.add("assistant-chat-open");
+    document.documentElement.classList.add("assistant-chat-open");
+    return () => {
+      document.body.classList.remove("assistant-chat-open");
+      document.documentElement.classList.remove("assistant-chat-open");
+      document.body.style.overflow = "";
+      document.documentElement.style.overflow = "";
+    };
+  }, []);
   const [messages, setMessages] = useState<Message[]>([welcomeMessage]);
   const [input, setInput] = useState("");
   const [language, setLanguage] = useState<AssistantLanguage>("arabic");
