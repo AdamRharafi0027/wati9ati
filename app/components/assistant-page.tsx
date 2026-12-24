@@ -116,14 +116,14 @@ function welcomeForLanguage(language: AssistantLanguage, ragEnabled: boolean, st
 }
 
 function sectionPrompt(section: AssistantSection | undefined) {
-  if (!section) return "اشرح لي هذا الإجراء باللغة العربية.";
+  if (!section) return "شرح ليا هاد الإجراء بالدارجة المغربية بطريقة بسيطة.";
   const prompts: Record<AssistantSection, string> = {
-    documents: "اشرح لي الوثائق المطلوبة في هذا الإجراء باللغة العربية.",
-    receivingDepartment: "ما الإدارة التي تستقبل الطلب في هذا الإجراء؟",
-    processingDepartment: "ما الإدارة المسؤولة عن معالجة الطلب في هذا الإجراء؟",
-    duration: "ما مدة معالجة هذا الإجراء؟",
-    cost: "اشرح لي تكلفة هذا الإجراء وشروطه باللغة العربية.",
-    legalReferences: "اشرح لي المراجع القانونية المتوفرة لهذا الإجراء باللغة العربية.",
+    documents: "شرح ليا الوثائق المطلوبة فهاد الإجراء بالدارجة المغربية بطريقة بسيطة.",
+    receivingDepartment: "شنو هي الإدارة اللي كتستقبل الطلب فهاد الإجراء؟ شرح ليا بالدارجة.",
+    processingDepartment: "شنو هي الإدارة اللي مكلفة بمعالجة الطلب فهاد الإجراء؟ شرح ليا بالدارجة.",
+    duration: "شحال كتاخد مدة معالجة هاد الإجراء؟ شرح ليا بالدارجة.",
+    cost: "شرح ليا الثمن ديال هاد الإجراء وشروطو بالدارجة المغربية.",
+    legalReferences: "شرح ليا المراجع القانونية المتوفرة لهاد الإجراء بالدارجة المغربية.",
   };
   return prompts[section];
 }

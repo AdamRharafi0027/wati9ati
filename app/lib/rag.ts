@@ -34,7 +34,11 @@ export function isRagConfigured() {
 
 function detectedLanguage(request: AssistantRequest): AssistantLanguage {
   const message = request.message;
-  if (/\p{Script=Arabic}/u.test(message)) return "arabic";
+  if (/\p{Script=Arabic}/u.test(message)) {
+    const darijaCues = /(?:بالدارجة|بالدرجة|الدارجة|دارجة|شرح ليا|عطيني|قول ليا|شنو|اشنو|كيداير|كيفاش|واش|ديال|باش|مزيان|بزاف|شحال|هاد|غا|را|ماشي|عافاك|زوين|دابا|حيت|علاش|فين|كاين|كتاخد)/u;
+    if (request.language === "darija" || darijaCues.test(message)) return "darija";
+    return "arabic";
+  }
   if (/(?:bonjour|salut|je |j'ai|vous|votre|quelle|quels|comment|combien|documents|délai|delai|frais|prix|administration)/iu.test(message)) {
     return "french";
   }

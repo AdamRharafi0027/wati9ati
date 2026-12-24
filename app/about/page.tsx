@@ -18,7 +18,7 @@ export default function AboutPage() {
           <p>تساعد وثيقتي المواطنين في المغرب على فهم الإجراءات الإدارية وتجهيز وثائقهم وتوفير الوقت.</p>
           <Link className="button button-primary" href="/documents">تصفّح الإجراءات <ArrowLeft size={17} /></Link>
         </div>
-        <div className="about-seal" aria-hidden="true">وثيقتي<br /><span>✳</span><small>بكل وضوح</small></div>
+        <div className="about-seal " aria-hidden="true"></div>
       </section>
       <section className="section-container principles-section">
         <div className="section-heading">

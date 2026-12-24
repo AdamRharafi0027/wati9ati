@@ -7,12 +7,12 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-//   return <AssistantPage />;
-return (
-	<>
-	<div className="flex flex-col items-center justify-center h-screen py-2">
-		<h1 className="text-6xl font-bold text-red-500" >the ai assistance is not available now </h1>
-	</div>
-	</>
-)
+  return <AssistantPage />;
+// return (
+// 	<>
+// 	<div className="flex flex-col items-center justify-center h-screen py-2">
+// 		<h1 className="text-6xl font-bold text-red-500" >the ai assistance is not available now </h1>
+// 	</div>
+// 	</>
+// )
 }
