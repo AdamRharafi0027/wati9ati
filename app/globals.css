@@ -32,7 +32,7 @@ body {
 }
 body > * { position: relative; z-index: 1; }
 .site-zellij-decor { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
-.zellij-piece { position: absolute; display: block; height: auto; opacity: .22; filter: saturate(1.05) contrast(1.02); user-select: none; }
+.zellij-piece { position: absolute; display: block; height: auto; opacity: .10!important; filter: saturate(1.05) contrast(1.02); user-select: none; }
 .zellij-piece-main { top: -70px; right: -60px; width: min(38vw, 520px); opacity: .24; transform: rotate(-8deg); }
 .zellij-piece-left { top: 180px; left: -40px; width: min(16vw, 220px); opacity: .16; transform: rotate(12deg); }
 .zellij-piece-bottom { bottom: -50px; left: 6%; width: min(20vw, 280px); opacity: .14; transform: rotate(-10deg); }
