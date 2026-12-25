@@ -34,6 +34,10 @@ export default function SiteFooter() {
         <span className="footer-star" aria-hidden="true">✳</span>
         <span>معلومات إرشادية مستقلة · تحقّق من الجهات الرسمية</span>
       </div>
+	        <div className="footer-credit">
+        Created with love by <span>majnaou</span>, <span>arharafi</span> &amp; <span>Mecha-RR</span>
+      </div>
+
     </footer>
   );
 }

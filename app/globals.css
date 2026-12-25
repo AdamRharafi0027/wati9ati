@@ -223,6 +223,8 @@ a { color: inherit; text-decoration: none; }
 .footer-label { margin-bottom: 3px; color: white; font-size: 11px; font-weight: 700; }
 .footer-links a { display: inline-flex; align-items: center; gap: 4px; }
 .footer-bottom { position: relative; z-index: 1; min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 10px max(calc((100vw - 1190px)/2), 28px); border-top: 1px solid rgba(255,255,255,.13); color: #a9beb0; font-size: 9px; }
+.footer-credit { position: relative; z-index: 1; padding: 0 max(calc((100vw - 1190px)/2), 28px) 16px; color: #cfe0d6; font-size: 13px; text-align: center; }
+.footer-credit span { color: #fff; font-weight: 700; }
 .footer-star { color: #d7bf7f; font-size: 17px; }
 
 .floating-actions { position: fixed; z-index: 40; right: 25px; bottom: 24px; display: flex; flex-direction: column-reverse; gap: 11px; }
